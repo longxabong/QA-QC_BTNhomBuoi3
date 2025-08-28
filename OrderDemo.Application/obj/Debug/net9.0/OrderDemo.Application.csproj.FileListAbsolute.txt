@@ -1,0 +1,15 @@
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\bin\Debug\net9.0\OrderDemo.Application.deps.json
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\bin\Debug\net9.0\OrderDemo.Application.dll
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\bin\Debug\net9.0\OrderDemo.Application.pdb
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\bin\Debug\net9.0\OrderDemo.Domain.dll
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\bin\Debug\net9.0\OrderDemo.Domain.pdb
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.csproj.AssemblyReference.cache
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.AssemblyInfoInputs.cache
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.AssemblyInfo.cs
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.csproj.CoreCompileInputs.cache
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDem.0896BEB6.Up2Date
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.dll
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\refint\OrderDemo.Application.dll
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\OrderDemo.Application.pdb
+C:\Users\Longxabong\Desktop\BAITAPQAQC-Bai2b\OrderDemo.Application\obj\Debug\net9.0\ref\OrderDemo.Application.dll
