@@ -1,0 +1,32 @@
+D:\qaqc\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.exe
+D:\qaqc\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.deps.json
+D:\qaqc\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.runtimeconfig.json
+D:\qaqc\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.dll
+D:\qaqc\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.pdb
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.Form1.resources
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.csproj.GenerateResource.cache
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.GeneratedMSBuildEditorConfig.editorconfig
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.AssemblyInfoInputs.cache
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.AssemblyInfo.cs
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.csproj.CoreCompileInputs.cache
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.dll
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\refint\PtrinhBacII.dll
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.pdb
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.genruntimeconfig.cache
+D:\qaqc\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\ref\PtrinhBacII.dll
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.exe
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.deps.json
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.runtimeconfig.json
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.dll
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\bin\Debug\net8.0-windows\PtrinhBacII.pdb
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.Form1.resources
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.csproj.GenerateResource.cache
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.AssemblyInfoInputs.cache
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.AssemblyInfo.cs
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.csproj.CoreCompileInputs.cache
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.dll
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\refint\PtrinhBacII.dll
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.pdb
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\PtrinhBacII.genruntimeconfig.cache
+C:\Users\Longxabong\Downloads\Bai 2a\PtrinhBacII\PtrinhBacII\obj\Debug\net8.0-windows\ref\PtrinhBacII.dll

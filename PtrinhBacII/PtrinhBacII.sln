@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35208.52
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PtrinhBacII", "PtrinhBacII\PtrinhBacII.csproj", "{475A2F76-1679-486E-B15A-5BFE3F333730}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test_PtrinhBacII", "Test_PtrinhBacII\Test_PtrinhBacII.csproj", "{AA2ED1B3-F18C-453E-BA09-62567F202371}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{475A2F76-1679-486E-B15A-5BFE3F333730}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{475A2F76-1679-486E-B15A-5BFE3F333730}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{475A2F76-1679-486E-B15A-5BFE3F333730}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{475A2F76-1679-486E-B15A-5BFE3F333730}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA2ED1B3-F18C-453E-BA09-62567F202371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA2ED1B3-F18C-453E-BA09-62567F202371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA2ED1B3-F18C-453E-BA09-62567F202371}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA2ED1B3-F18C-453E-BA09-62567F202371}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {19758DE5-3785-41FD-B273-726B6C15F67E}
+	EndGlobalSection
+EndGlobal
